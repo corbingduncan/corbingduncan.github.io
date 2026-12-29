@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Corbin Duncan</title>
   <base target="_blank">
   <style>
@@ -14,7 +14,7 @@
       padding: 20px;
       color: #333;
     }
-    
+
     #profile-photo {
       width: 150px;
       height: 150px;
@@ -22,57 +22,94 @@
       margin-bottom: 20px;
       object-fit: cover;
     }
-    
+
     h1 {
       margin-top: 0;
       font-size: 2em;
     }
-    
+
     .section-title {
       margin-top: 20px;
       font-weight: bold;
       font-size: inherit;
       margin-bottom: 10px;
     }
-    
+
     a {
       color: #0366d6;
       text-decoration: none;
     }
-    
+
     a:hover {
       text-decoration: underline;
     }
-    
+
+    .cover-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+      margin: 10px 0 24px;
+    }
+
+    .cover-grid figure {
+      margin: 0;
+    }
+
+    .cover-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 960 / 1281;
+      object-fit: cover;
+      border: 1px solid #ddd;
+    }
+
+    .cover-grid figcaption {
+      margin-top: 6px;
+      font-size: 0.78rem;
+      line-height: 1.35;
+    }
+
     ul {
       list-style-type: none;
       padding-left: 20px;
       margin-top: 10px;
     }
-    
+
     li {
       margin-bottom: 10px;
     }
-    
+
     .view-all {
       margin-top: 15px;
     }
-    
+
     #footer {
       margin-top: 40px;
       padding-top: 20px;
       border-top: 1px solid #ddd;
       text-align: center;
     }
-    
-    @media (max-width: 600px) {
+
+    @media (max-width: 700px) {
+      .cover-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
       body {
         padding: 10px;
       }
-      
+
       #profile-photo {
         width: 120px;
         height: 120px;
+      }
+
+      .cover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
       }
     }
   </style>
@@ -80,9 +117,34 @@
 <body>
   <img id="profile-photo" src="profile-photo.jpg" alt="Corbin Duncan">
   <h1>Corbin Duncan</h1>
-  <p>Hello! I write about global affairs and geopolitics for The Economist. I am particularly interested in the intersection of China, technology and security.</p> 
+  <p>Hello! I write about global affairs and geopolitics for The Economist. I am particularly interested in the intersection of China, technology and security.</p>
   <p>I completed my undergraduate studies in government and economics at Harvard and was a Schwarzman Scholar at Tsinghua University in Beijing.</p>
   <p>I occasionally appear on podcasts and The Economist's Insider programmes. I also contribute to the Australia in the World podcast of the Australian National University.</p>
+
+  <div class="section-title">Cover stories</div>
+  <div class="cover-grid" aria-label="Selected Economist covers">
+    <figure>
+      <img src="covers/20260919_DE_UK.webp" alt="The Economist cover: Can the AI arms race be stopped?" loading="lazy">
+      <figcaption>Can the AI arms race be stopped? (2026)</figcaption>
+    </figure>
+    <figure>
+      <img src="covers/20260509_DE_UK.webp" alt="The Economist cover: The summit of suspicion" loading="lazy">
+      <figcaption>The summit of suspicion (2026)</figcaption>
+    </figure>
+    <figure>
+      <img src="covers/20260418_DE_UK.webp" alt="The Economist cover: The Mythos moment" loading="lazy">
+      <figcaption>The Mythos moment (2026)</figcaption>
+    </figure>
+    <figure>
+      <img src="covers/20260131_DE_AP.webp" alt="The Economist cover: Xi’s purge" loading="lazy">
+      <figcaption>Xi’s purge (2026)</figcaption>
+    </figure>
+    <figure>
+      <img src="covers/20250913_DE_EU.webp" alt="The Economist cover: Peak Human" loading="lazy">
+      <figcaption>Peak Human (2025)</figcaption>
+    </figure>
+  </div>
+
   <div class="section-title">Selected Writing</div>
   <ul>
     <li><a href="https://www.economist.com/finance-and-economics/2026/09/29/the-ai-boom-meets-a-new-kind-of-crypto-scam">The AI boom meets a new kind of crypto scam</a> (2026)</li>
@@ -99,7 +161,7 @@
     <li><a href="https://www.economist.com/finance-and-economics/2024/06/27/how-chinese-goods-dodge-american-tariffs">How Chinese goods dodge American tariffs</a> (2024)</li>
     <li><a href="https://www.economist.com/finance-and-economics/2024/04/30/immigration-is-surging-with-big-economic-consequences">Immigration is surging, with big economic consequences</a> (2024)</li>
   </ul>
-  
+
   <div class="view-all">
     <p>You can see more of my work <a href="https://localminima.substack.com/">here</a>.</p>
   </div>
@@ -108,9 +170,3 @@
   </div>
 </body>
 </html>
-
-
-
-
-
-
